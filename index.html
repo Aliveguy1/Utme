@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UNIOSUN Screening Point Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>UNIOSUN Screening Point Calculator</h1>
+    <form id="screeningForm">
+      <label for="jamb">JAMB Score (0-400):</label>
+      <input type="number" id="jamb" name="jamb" min="0" max="400" required>
+      <div class="olevel-section">
+        <label>O'Level Grades (5 relevant subjects):</label>
+        <div class="grades">
+          <select class="grade" required>
+            <option value="">--Grade--</option>
+            <option value="A1">A1</option>
+            <option value="B2">B2</option>
+            <option value="B3">B3</option>
+            <option value="C4">C4</option>
+            <option value="C5">C5</option>
+            <option value="C6">C6</option>
+            <option value="D7">D7</option>
+            <option value="E8">E8</option>
+            <option value="F9">F9</option>
+          </select>
+          <select class="grade" required>
+            <option value="">--Grade--</option>
+            <option value="A1">A1</option>
+            <option value="B2">B2</option>
+            <option value="B3">B3</option>
+            <option value="C4">C4</option>
+            <option value="C5">C5</option>
+            <option value="C6">C6</option>
+            <option value="D7">D7</option>
+            <option value="E8">E8</option>
+            <option value="F9">F9</option>
+          </select>
+          <select class="grade" required>
+            <option value="">--Grade--</option>
+            <option value="A1">A1</option>
+            <option value="B2">B2</option>
+            <option value="B3">B3</option>
+            <option value="C4">C4</option>
+            <option value="C5">C5</option>
+            <option value="C6">C6</option>
+            <option value="D7">D7</option>
+            <option value="E8">E8</option>
+            <option value="F9">F9</option>
+          </select>
+          <select class="grade" required>
+            <option value="">--Grade--</option>
+            <option value="A1">A1</option>
+            <option value="B2">B2</option>
+            <option value="B3">B3</option>
+            <option value="C4">C4</option>
+            <option value="C5">C5</option>
+            <option value="C6">C6</option>
+            <option value="D7">D7</option>
+            <option value="E8">E8</option>
+            <option value="F9">F9</option>
+          </select>
+          <select class="grade" required>
+            <option value="">--Grade--</option>
+            <option value="A1">A1</option>
+            <option value="B2">B2</option>
+            <option value="B3">B3</option>
+            <option value="C4">C4</option>
+            <option value="C5">C5</option>
+            <option value="C6">C6</option>
+            <option value="D7">D7</option>
+            <option value="E8">E8</option>
+            <option value="F9">F9</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit">Calculate</button>
+    </form>
+    <div id="result"></div>
+    <div class="contact-info">
+      Contact: <a href="tel:+2348159619914" style="color:#37ffa1;text-decoration:none;">+2348159619914</a>
+      <a class="whatsapp-link" href="https://wa.me/2348159619914" target="_blank" title="Chat on WhatsApp">
+        <svg class="whatsapp-logo" viewBox="0 0 32 32">
+          <circle cx="16" cy="16" r="16" fill="#25d366"/>
+          <path fill="#fff" d="M24.7 21.7c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.5-.2-.7.2s-.8 1.2-1 .1c-.2-.2-.4-.3-.7-.5-.7-.3-1.3-.7-1.9-1.3-.4-.4-.7-.8-1-1.3-.2-.4 0-.6.1-.8.1-.1.2-.3.3-.4.1-.2.1-.3 0-.5-.1-.2-.7-1.6-.9-2.1-.2-.5-.4-.4-.6-.4h-.6c-.1 0-.3 0-.5.2-.2.2-.8.8-.8 2 0 1.2 1.2 2.3 1.4 2.5.2.2 2.3 3.6 5.7 4.6.8.2 1.4.3 1.9.2.6 0 1.2-.5 1.4-.9.2-.4.2-.8.1-.9-.2-.1-.4-.2-.9-.4zm-8.8 6c-1.5 0-2.9-.4-4.1-1.2l-4.6 1.2 1.2-4.5c-.8-1.2-1.2-2.6-1.2-4.1 0-4.2 3.5-7.7 7.7-7.7 2.1 0 4 .8 5.5 2.3s2.3 3.4 2.3 5.5c0 4.3-3.5 7.7-7.8 7.7zm0-17.5c-5.5 0-10 4.5-10 10 0 1.8.5 3.5 1.4 5l-1.9 6.8c-.2.6.4 1.1 1 .9l6.8-1.9c1.5.9 3.2 1.4 5 1.4 5.5 0 10-4.5 10-10s-4.5-10-10-10z"/>
+        </svg>
+        WhatsApp
+      </a>
+    </div>
+    <footer>
+      <p>Made with 💙 by Masus Tv ✨</p>
+    </footer>
+  </div>
+  <!-- Popup Smart Tab -->
+  <a href="https://chat.whatsapp.com/BHVgV7y64miDcK435AblVf" class="popup-tab" target="_blank" title="Join Osun University Aspirant Group">
+    <span style="position:relative;">
+      <svg class="popup-wa-logo" viewBox="0 0 32 32">
+        <circle cx="16" cy="16" r="16" fill="#25d366"/>
+        <path fill="#fff" d="M24.7 21.7c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.5-.2-.7.2s-.8 1.2-1 .1c-.2-.2-.4-.3-.7-.5-.7-.3-1.3-.7-1.9-1.3-.4-.4-.7-.8-1-1.3-.2-.4 0-.6.1-.8.1-.1.2-.3.3-.4.1-.2.1-.3 0-.5-.1-.2-.7-1.6-.9-2.1-.2-.5-.4-.4-.6-.4h-.6c-.1 0-.3 0-.5.2-.2.2-.8.8-.8 2 0 1.2 1.2 2.3 1.4 2.5.2.2 2.3 3.6 5.7 4.6.8.2 1.4.3 1.9.2.6 0 1.2-.5 1.4-.9.2-.4.2-.8.1-.9-.2-.1-.4-.2-.9-.4zm-8.8 6c-1.5 0-2.9-.4-4.1-1.2l-4.6 1.2 1.2-4.5c-.8-1.2-1.2-2.6-1.2-4.1 0-4.2 3.5-7.7 7.7-7.7 2.1 0 4 .8 5.5 2.3s2.3 3.4 2.3 5.5c0 4.3-3.5 7.7-7.8 7.7zm0-17.5c-5.5 0-10 4.5-10 10 0 1.8.5 3.5 1.4 5l-1.9 6.8c-.2.6.4 1.1 1 .9l6.8-1.9c1.5.9 3.2 1.4 5 1.4 5.5 0 10-4.5 10-10s-4.5-10-10-10z"/>
+      </svg>
+    </span>
+    Click Here to Join Osun University Aspirant Group
+  </a>
+  <script>
+    const gradePoints = {
+      "A1": 8, "B2": 7, "B3": 6, "C4": 5,
+      "C5": 4, "C6": 3, "D7": 2, "E8": 1, "F9": 0
+    };
+
+    document.getElementById('screeningForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Get JAMB score
+      const jamb = Number(document.getElementById('jamb').value);
+      if (isNaN(jamb) || jamb < 0 || jamb > 400) {
+        showResult("Please enter a valid JAMB score (0-400).", true);
+        return;
+      }
+
+      // Get O'Level grades
+      const gradeEls = document.querySelectorAll('.grade');
+      let olevelGrades = [];
+      for (let el of gradeEls) {
+        if (!el.value) {
+          showResult("Please select all 5 O'Level grades.", true);
+          return;
+        }
+        olevelGrades.push(el.value);
+      }
+
+      // Calculate JAMB %
+      const jambPercent = (jamb * 60) / 400;
+
+      // Calculate O'Level %
+      let olevelPercent = olevelGrades.reduce((acc, g) => acc + (gradePoints[g] || 0), 0);
+
+      const total = jambPercent + olevelPercent;
+
+      showResult(`Your UNIOSUN Screening Score: <span>${total.toFixed(2)}%</span>`);
+    });
+
+    function showResult(msg, isError=false) {
+      const resultDiv = document.getElementById('result');
+      resultDiv.style.color = isError ? '#ff3b3b' : '#6c63ff';
+      resultDiv.innerHTML = msg;
+    }
+  </script>
+</body>
+</html>
